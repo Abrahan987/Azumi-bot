@@ -10,7 +10,8 @@
     "plugins": "plugins"
   },
   "scripts": {
-    "start": "node index.js",
+    "start": "node index.js --server",
+    "dev": "node index.js --server",
     "qr": "node index.js qr",
     "code": "node index.js code",
     "test": "node test.js",
